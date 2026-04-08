@@ -1,0 +1,19 @@
+{
+  "environment": "qa",
+  "baseUrl": "https://example.com",
+  "browser": "chrome",
+  "browserOptions": {
+    "headless": false,
+    "startMaximized": true
+  },
+  "timeouts": {
+    "implicitWaitSeconds": 5,
+    "explicitWaitSeconds": 15,
+    "pageLoadTimeoutSeconds": 30
+  },
+  "screenshots": {
+    "enabled": true,
+    "directory": "target/screenshots",
+    "captureOnFailure": true
+  }
+}

@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Automation Framework Suite" parallel="false">
+    <listeners>
+        <listener class-name="com.infovision.framework.listeners.TestListener" />
+    </listeners>
+
+    <test name="Smoke Tests">
+        <classes>
+            <class name="com.infovision.tests.smoke.HomePageTest" />
+        </classes>
+    </test>
+</suite>

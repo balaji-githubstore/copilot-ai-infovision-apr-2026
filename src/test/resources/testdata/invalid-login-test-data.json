@@ -1,0 +1,46 @@
+{
+  "testCases": [
+    {
+      "testCaseId": "INVALID_LOGIN_001",
+      "scenario": "Login with invalid password",
+      "username": "valid.user@example.com",
+      "password": "WrongPassword123",
+      "expectedErrorMessage": "Invalid username or password."
+    },
+    {
+      "testCaseId": "INVALID_LOGIN_002",
+      "scenario": "Login with invalid username",
+      "username": "invalid.user@example.com",
+      "password": "CorrectPassword123",
+      "expectedErrorMessage": "Invalid username or password."
+    },
+    {
+      "testCaseId": "INVALID_LOGIN_003",
+      "scenario": "Login with both username and password invalid",
+      "username": "unknown.user@example.com",
+      "password": "BadPassword456",
+      "expectedErrorMessage": "Invalid username or password."
+    },
+    {
+      "testCaseId": "INVALID_LOGIN_004",
+      "scenario": "Login with empty username",
+      "username": "",
+      "password": "SomePassword123",
+      "expectedErrorMessage": "Username is required."
+    },
+    {
+      "testCaseId": "INVALID_LOGIN_005",
+      "scenario": "Login with empty password",
+      "username": "valid.user@example.com",
+      "password": "",
+      "expectedErrorMessage": "Password is required."
+    },
+    {
+      "testCaseId": "INVALID_LOGIN_006",
+      "scenario": "Login with both fields empty",
+      "username": "",
+      "password": "",
+      "expectedErrorMessage": "Username and password are required."
+    }
+  ]
+}

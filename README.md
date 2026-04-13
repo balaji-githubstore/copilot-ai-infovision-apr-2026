@@ -1,40 +1,30 @@
-# Automation Framework
+# GenAI for Software Testing Session Summary
 
-Maven-based Selenium automation framework using Java 21, TestNG, WebDriverManager, JSON configuration, and Page Object Model structure.
+This repository accompanies the Infovision Apr 2026 session on GenAI for software testing. The session was structured to build practical awareness of how GenAI connects to testing workflows and how modern tooling can support QA work.
 
-## Prerequisites
+## High-Level Coverage
 
-- Java 21
-- Maven 3.9+
-- Chrome, Firefox, or Edge installed locally
+The session covered the following areas at a high level:
 
-## Project Structure
+- Foundational concepts needed to understand the broader GenAI and testing landscape.
+- Practical understanding of large language model behavior in a testing context.
+- Prompt design and response-control concepts relevant to QA usage.
+- Manual testing use cases where GenAI can improve analysis, drafting, and productivity.
+- Copilot-assisted QA automation workflows.
+- MCP and CLI-based ways of accelerating automation-related tasks.
 
-- `src/main/java/com/infovision/framework` contains reusable framework code.
-- `src/test/java/com/infovision/tests` contains executable TestNG tests.
-- `src/test/resources/config/config.json` contains environment and browser settings.
-- `src/test/resources/testng.xml` defines the suite and listener registration.
+## What Was Covered In The Session
 
-## Run Commands
+Across the session days, the focus remained on applying GenAI in a software testing setting rather than discussing platform-specific implementation depth. The content moved from conceptual orientation into practical QA usage patterns and then into tool-assisted automation workflows.
 
-Compile only:
+At a high level, participants were exposed to:
 
-```bash
-mvn -q -DskipTests compile
-```
+- The overall GenAI testing landscape and its relevance to QA teams.
+- Core behavioral characteristics of language-model-driven systems that influence validation work.
+- Structured prompting approaches for better testing outcomes.
+- Hands-on testing-oriented use of GenAI for common QA activities.
+- Modern assistant-driven automation support using Copilot, MCP, and command-line workflows.
 
-Run the suite:
+## Scope Note
 
-```bash
-mvn test
-```
-
-Override browser or environment:
-
-```bash
-mvn test -Dbrowser=firefox -Denvironment=qa
-```
-
-## Failure Screenshots
-
-On test failure, the TestNG listener saves screenshots under `target/screenshots` using a timestamped file name.
+This README intentionally avoids detailed definitions, examples, and discussion specifics from the session material. It is designed to give new visitors only a high-level view of what the session covered.

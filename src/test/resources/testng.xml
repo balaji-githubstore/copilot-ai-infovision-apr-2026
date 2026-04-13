@@ -7,6 +7,7 @@
     <test name="Smoke Tests">
         <classes>
             <class name="com.infovision.tests.smoke.HomePageTest" />
+            <class name="com.infovision.tests.smoke.FacebookInvalidLoginTest" />
         </classes>
     </test>
 </suite>
